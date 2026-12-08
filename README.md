@@ -1,3 +1,5 @@
+# Name : Sanjay R
+# Reg : 212224060233
 ## Aim
 To study the identification parameters of a silicon wafer, understand the sequence of wafer dicing, and describe the proper preservation and handling of diced silicon samples.
 
@@ -64,8 +66,13 @@ Visible defects (chipping / cracks / particles)
 
 Storage method	
 
+<img width="717" height="483" alt="image" src="https://github.com/user-attachments/assets/70de177b-f6f0-455c-ad61-7b5f0531f09b" />
+
+
 ## Output to be attached
-A labelled photograph or diagram of a silicon wafer showing its flat/notch and a representative image of diced dies. Add labels for wafer diameter, orientation reference and die streets where applicable.
+A labelled photograph or diagram of a silicon wafer showing its flat/notch and a representative image of diced dies. Add labels for wafer diameter, orientation reference and die streets where applicable.<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/c8d2bea0-d74c-463e-9c5b-48ca34307e17" />
+
+
 
 ## Result
 The wafer identification parameters, basic dicing sequence, common dicing defects and appropriate preservation methods were studied and documented.
